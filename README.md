@@ -129,8 +129,8 @@ This is a collection of awesome resources related to the yearly
 *Templates, cookiecutters and skeletons for quickly setting up projects
 in your favourite language.*
 
-* [fspoettel/advent-of-code-rust](https://github.com/fspoettel/advent-of-code-rust) ⭐ 830 | 🐛 9 | 🌐 Rust | 📅 2026-11-20 *(Rust)*
-* [kotlin-hands-on/advent-of-code-kotlin-template](https://github.com/kotlin-hands-on/advent-of-code-kotlin-template) ⭐ 699 | 🐛 6 | 🌐 Kotlin | 📅 2025-11-29 *(Kotlin)*
+* [fspoettel/advent-of-code-rust](https://github.com/fspoettel/advent-of-code-rust) ⭐ 830 | 🐛 9 | 🌐 Rust | 📅 2026-11-30 *(Rust)*
+* [kotlin-hands-on/advent-of-code-kotlin-template](https://github.com/kotlin-hands-on/advent-of-code-kotlin-template) ⭐ 701 | 🐛 5 | 🌐 Kotlin | 📅 2026-11-30 *(Kotlin)*
 * [gobanos/cargo-aoc](https://github.com/gobanos/cargo-aoc) ⭐ 476 | 🐛 51 | 🌐 Rust | 📅 2025-05-09 *(Rust)*
 * [mhanberg/advent-of-code-elixir-starter](https://github.com/mhanberg/advent-of-code-elixir-starter) ⭐ 216 | 🐛 0 | 🌐 Elixir | 📅 2024-12-03 *(Elixir)*
 * [SpexGuy/Zig-AoC-Template](https://github.com/SpexGuy/Zig-AoC-Template) ⭐ 130 | 🐛 2 | 🌐 Zig | 📅 2024-11-10 *(Zig)*
@@ -169,7 +169,7 @@ in your favourite language.*
 * [JohnBjrk/adglent](https://github.com/JohnBjrk/adglent) ⭐ 3 | 🐛 1 | 🌐 Gleam | 📅 2024-11-08 *Gleam*
 * [nickyvanurk/advent-of-code-rust-template](https://github.com/nickyvanurk/advent-of-code-rust-template) ⭐ 3 | 🐛 0 | 🌐 Rust | 📅 2020-12-01 *(Rust)*
 * [nnari/aoc-typescript-starter](https://github.com/nnari/aoc-typescript-starter) ⭐ 3 | 🐛 0 | 🌐 TypeScript | 📅 2021-11-30 *(TypeScript)*
-* [viceroypenguin/adventofcode.template](https://github.com/viceroypenguin/adventofcode.template) ⭐ 3 | 🐛 1 | 🌐 C# | 📅 2025-12-01 *(C#)*
+* [viceroypenguin/adventofcode.template](https://github.com/viceroypenguin/adventofcode.template) ⭐ 3 | 🐛 1 | 🌐 C# | 📅 2026-11-30 *(C#)*
 * [Kaitachi/ChallengeStarter](https://github.com/Kaitachi/ChallengeStarter) ⭐ 2 | 🐛 0 | 🌐 Swift | 📅 2022-12-01 *(Swift)*
 * [advent-of-code-template](https://github.com/ridaamirini/advent-of-code-template) ⭐ 2 | 🐛 0 | 🌐 PHP | 📅 2025-09-15 *(PHP)*
 * [matijaoe/advent-of-code](https://github.com/matijaoe/advent-of-code) ⭐ 2 | 🐛 0 | 🌐 TypeScript | 📅 2023-12-16  *(TypeScript / Bun)*
@@ -202,14 +202,14 @@ in your favourite language.*
 * [aocf](https://github.com/nuxeh/aocf) ⭐ 37 | 🐛 10 | 🌐 Rust | 📅 2024-12-02 -- A CLI tool (and also, optionally, crate) written in Rust, with a CLI inspired by git. Problem briefs may be displayed in a scrollable ANSI terminal (mostly) faithful to the AoC website.
 * [aoc\_rb](https://github.com/pacso/aoc_rb) ⭐ 26 | 🐛 1 | 🌐 Ruby | 📅 2024-12-10 -- A Ruby gem that generates an empty AoC project, and provides command-line tools for fetching input and submitting solutions  *(Ruby)*
 * [adventofcode-badge](https://github.com/stackcats/adventofcode-badge) ⭐ 22 | 🐛 0 | 🌐 JavaScript | 📅 2025-08-14 -- An interface over Shields.io to facilitate the creation of badges from Advent of Code.
-* [Kodvent](https://github.com/DmitryNekrasov/kodvent) ⭐ 22 | 🐛 1 | 🌐 Kotlin | 📅 2026-11-28 -- a Kotlin utility library for competitive programming and Advent of Code challenges, providing efficient data structures, mathematical functions and string algorithms. *(Kotlin)*
+* [Kodvent](https://github.com/DmitryNekrasov/kodvent) ⭐ 22 | 🐛 1 | 🌐 Kotlin | 📅 2026-11-29 -- a Kotlin utility library for competitive programming and Advent of Code challenges, providing efficient data structures, mathematical functions and string algorithms. *(Kotlin)*
 * [eggnog](https://github.com/breakthatbass/eggnog) ⭐ 21 | 🐛 5 | 🌐 C | 📅 2021-12-10 -- CLI for getting input, directions (with nice colors!), and submitting answers. Caches absolutely everything. *(C)*
 * [advent\_of\_code\_utils](https://github.com/mathsaey/advent_of_code_utils) ⭐ 18 | 🐛 1 | 🌐 Elixir | 📅 2026-02-02 -- Input fetcher and boilerplate generator for those solving AoC in Elixir. *(Elixir)*
 * [AocKt](https://github.com/Jadarma/advent-of-code-kotlin) ⭐ 16 | 🐛 0 | 🌐 Kotlin | 📅 2026-11-23 -- A testing library for creating unit tests for AoC solutions with minimal boilerplate. *(Kotlin)*
 * [erikw/advent-of-code-solutions](https://github.com/erikw/advent-of-code-solutions) ⭐ 16 | 🐛 0 | 🌐 Ruby | 📅 2026-05-08 Util scripts for creating year/day folder/files from language templates, input fetching, boiler plate file generation. See `bin/solve_day.sh` and `bin/stats.sh`.
 * [advent-of-code-client](https://github.com/toblu/advent-of-code-client) ⭐ 15 | 🐛 1 | 🌐 TypeScript | 📅 2022-12-10 -- A Node.js package for fetching inputs, running puzzle challenges and submitting answers to adventofcode.com directly from your JavaScript code. Also includes some commonly used & customizable input transformation functions. *(JavaScript)*
 * [aoc\_helper](https://github.com/Starwort/aoc_helper) ⭐ 14 | 🐛 0 | 🌐 Python | 📅 2025-12-08 -- `aoc_helper` is a library and command line tool which can generate templates, fetch puzzle inputs, submit solutions, and even automatically detect the tests! It also comes with a huge library of utility classes, such as fluent interfaces to iterators and lists, grids which can automatically read text, and more. *(Python)*
-* [advent-of-code-ocr](https://github.com/bsoyka/advent-of-code-ocr) ⭐ 13 | 🐛 4 | 🌐 Python | 📅 2026-11-23 -- Python module for parsing AoC ascii art words *(Python)*
+* [advent-of-code-ocr](https://github.com/bsoyka/advent-of-code-ocr) ⭐ 13 | 🐛 4 | 🌐 Python | 📅 2026-11-30 -- Python module for parsing AoC ascii art words *(Python)*
 * [esb](https://github.com/luxedo/esb) ⭐ 13 | 🐛 2 | 🌐 Python | 📅 2026-11-25 -- `esb` is a CLI tool to help us elves save Christmas for the yearly [Advent of Code](https://adventofcode.com/) events. (Thank you, [Eric! 😉](https://twitter.com/ericwastl)). This tool fetches puzzle statements and puzzle data, creates language agnostic boilerplate code, test run and submit solutions and builds dashboards. Check out an [example repo](https://github.com/luxedo/advent-of-code) ⭐ 2 | 🐛 1 | 🌐 Go | 📅 2026-11-25 created using `esb`! *(Python, Rust, Elixir, Go)*
 * [aocinput](https://github.com/dds/aoc2020/blob/main/cmd/aocinput/aocinput.go) ⭐ 11 | 🐛 7 | 🌐 Go | 📅 2026-11-11 -- CLI for getting inputs. Clipboard support. Polite to AoC. Nice help and options. *(Go)*
 * [advent-of-code](https://github.com/jromero132/advent-of-code) ⭐ 10 | 🐛 0 | 🌐 Python | 📅 2025-12-17 -- Command-line interface to download challenge descriptions and inputs, manage, test and automatically submit solutions. *(Python)*
@@ -217,7 +217,7 @@ in your favourite language.*
 * [aoctimer](https://github.com/caderek/aoctimer) ⭐ 10 | 🐛 0 | 🌐 TypeScript | 📅 2022-12-01 -- A language-agnostic, multiplatform tool to measure your solution time in relative units, so you can share and compare your results with others.
 * [advent-of-code-runner](https://github.com/beakerandjake/advent-of-code-runner) ⭐ 10 | 🐛 8 | 🌐 JavaScript | 📅 2025-11-30 -- Node.JS CLI solution generator and runner. Downloads inputs, submits answers, prevents duplicate submissions, measures performance, tracks progress and outputs statistics. *(JavaScript)*
 * [aoc-ranking](https://github.com/freedomofkeima/aoc-ranking) ⭐ 9 | 🐛 0 | 🌐 HTML | 📅 2023-12-25 -- Show all non-zero score AoC participants in one, global scoreboard. *(Python)*
-* [aoc-agent](https://github.com/mazharenko/aoc-agent) ⭐ 7 | 🐛 4 | 🌐 C# | 📅 2026-07-01 -- C# source generator that generates: a) tests for your solution logic, b) complete runner that handles input fetching and answer submitting *(.NET)*
+* [aoc-agent](https://github.com/mazharenko/aoc-agent) ⭐ 7 | 🐛 3 | 🌐 C# | 📅 2026-11-30 -- C# source generator that generates: a) tests for your solution logic, b) complete runner that handles input fetching and answer submitting *(.NET)*
 * [@aocjs/cli](https://github.com/aocjs/cli) ⭐ 7 | 🐛 0 | 🌐 TypeScript | 📅 2021-12-01 -- Package for executing solutions with hot reload and data fetching *(JavaScript, TypeScript)*
 * [advent-of-code-ocr](https://github.com/mstksg/advent-of-code-ocr#readme) ⭐ 6 | 🐛 2 | 🌐 Haskell | 📅 2022-12-14 -- Command line utility and Haskell library for parsing AoC ascii art words *(Haskell)*
 * [aocd](https://github.com/Macil/aocd) ⭐ 5 | 🐛 0 | 🌐 TypeScript | 📅 2026-09-28 -- A template generator and library for solving AoC with Deno that handles input fetching and solution submitting. *(TypeScript / Deno)*
@@ -314,7 +314,7 @@ Read [CONTRIBUTING.md](/.github/CONTRIBUTING.md) to learn how to add your own re
 
 * [encse/adventofcode](https://github.com/encse/adventofcode) ⭐ 399 | 🐛 1 | 🌐 C# | 📅 2026-07-17 ![Last Commit on GitHub](https://img.shields.io/badge/last%20commit-2025--12--26-brightgreen)
 * [CameronAavik/AdventOfCode](https://github.com/CameronAavik/AdventOfCode) ⭐ 80 | 🐛 0 | 🌐 C# | 📅 2025-12-17 ![Last Commit on GitHub](https://img.shields.io/badge/last%20commit-2025--12--17-brightgreen)
-* [viceroypenguin/adventofcode](https://github.com/viceroypenguin/adventofcode) ⭐ 43 | 🐛 0 | 🌐 C# | 📅 2025-12-12 ![Last Commit on GitHub](https://img.shields.io/badge/last%20commit-2025--12--12-brightgreen)
+* [viceroypenguin/adventofcode](https://github.com/viceroypenguin/adventofcode) ⭐ 43 | 🐛 0 | 🌐 C# | 📅 2026-11-30 ![Last Commit on GitHub](https://img.shields.io/badge/last%20commit-2025--12--12-brightgreen)
 * [andrei-ned/advent-of-code](https://github.com/andrei-ned/advent-of-code) ⭐ 0 | 🐛 0 | 🌐 C++ | 📅 2026-01-03 ![Last Commit on GitHub](https://img.shields.io/badge/last%20commit-2026--01--03-brightgreen)
 * [ClxS/Advent-of-Code-2025](https://github.com/ClxS/Advent-of-Code-2025) ⭐ 0 | 🐛 0 | 🌐 C# | 📅 2025-12-04 ![Last Commit on GitHub](https://img.shields.io/badge/last%20commit-2025--12--04-brightgreen)
 * [MarkusG/AoC-2025](https://github.com/MarkusG/AoC-2025) ⭐ 0 | 🐛 0 | 🌐 C# | 📅 2025-12-14 ![Last Commit on GitHub](https://img.shields.io/badge/last%20commit-2025--12--14-brightgreen)
@@ -329,7 +329,7 @@ Read [CONTRIBUTING.md](/.github/CONTRIBUTING.md) to learn how to add your own re
 
 * [jromero132/advent-of-code](https://github.com/jromero132/advent-of-code) ⭐ 10 | 🐛 0 | 🌐 Python | 📅 2025-12-17 ![Last Commit on GitHub](https://img.shields.io/badge/last%20commit-2025--12--17-brightgreen)
 * [Aadv1k/AdventOfCpp2025](https://github.com/Aadv1k/AdventOfCpp2025) ⭐ 3 | 🐛 0 | 🌐 C++ | 📅 2025-12-07 ![Last Commit on GitHub](https://img.shields.io/badge/last%20commit-2025--12--07-brightgreen)
-* [arcogelderblom/AdventOfCode](https://github.com/arcogelderblom/AdventOfCode) ⭐ 2 | 🐛 0 | 🌐 C++ | 📅 2025-12-16 ![Last Commit on GitHub](https://img.shields.io/badge/last%20commit-2025--12--16-brightgreen)
+* [arcogelderblom/AdventOfCode](https://github.com/arcogelderblom/AdventOfCode) ⭐ 2 | 🐛 0 | 🌐 C++ | 📅 2026-11-30 ![Last Commit on GitHub](https://img.shields.io/badge/last%20commit-2025--12--16-brightgreen)
 * [AndriiSonsiadlo/advent-of-code-cpp](https://github.com/AndriiSonsiadlo/advent-of-code-cpp) ⭐ 0 | 🐛 0 | 🌐 C++ | 📅 2026-02-11 ![Last Commit on GitHub](https://img.shields.io/badge/last%20commit-2025--12--12-brightgreen)
 * [bg2b/aoc25](https://github.com/bg2b/aoc25) ⭐ 0 | 🐛 0 | 🌐 C++ | 📅 2025-12-29 ![Last Commit on GitHub](https://img.shields.io/badge/last%20commit-2025--12--29-brightgreen)
 * [marcelweikum/advent-of-code](https://github.com/marcelweikum/advent-of-code) ⭐ 0 | 🐛 0 | 🌐 C++ | 📅 2025-12-05 ![Last Commit on GitHub](https://img.shields.io/badge/last%20commit-2025--12--05-brightgreen)
@@ -346,7 +346,7 @@ Read [CONTRIBUTING.md](/.github/CONTRIBUTING.md) to learn how to add your own re
 
 *Solutions to AoC in Common Lisp.*
 
-* [ynadji/advent](https://github.com/ynadji/advent) ⭐ 2 | 🐛 0 | 🌐 Common Lisp | 📅 2026-11-28 ![Last Commit on GitHub](https://img.shields.io/badge/last%20commit-2026--10--07-brightgreen)
+* [ynadji/advent](https://github.com/ynadji/advent) ⭐ 2 | 🐛 0 | 🌐 Common Lisp | 📅 2026-11-30 ![Last Commit on GitHub](https://img.shields.io/badge/last%20commit-2026--10--07-brightgreen)
 * [deril/advent-of-code](https://github.com/deril/advent-of-code) ⭐ 0 | 🐛 0 | 🌐 Common Lisp | 📅 2025-12-07 ![Last Commit on GitHub](https://img.shields.io/badge/last%20commit-2025--12--07-brightgreen)
 
 #### Crystal
@@ -459,7 +459,7 @@ Read [CONTRIBUTING.md](/.github/CONTRIBUTING.md) to learn how to add your own re
 
 *Solutions to AoC in Java.*
 
-* [vuryss/aoc-java](https://github.com/vuryss/aoc-java) ⭐ 8 | 🐛 0 | 🌐 Java | 📅 2026-10-30 ![Last Commit on GitHub](https://img.shields.io/badge/last%20commit-2026--09--29-brightgreen)
+* [vuryss/aoc-java](https://github.com/vuryss/aoc-java) ⭐ 8 | 🐛 0 | 🌐 Java | 📅 2026-11-30 ![Last Commit on GitHub](https://img.shields.io/badge/last%20commit-2026--09--29-brightgreen)
 * [Viinyard/adventofcode](https://github.com/Viinyard/adventofcode) ⭐ 2 | 🐛 0 | 🌐 Java | 📅 2025-12-12 ![Last Commit on GitHub](https://img.shields.io/badge/last%20commit-2025--12--12-brightgreen)
 * [pin2t/aoc2025](https://github.com/pin2t/aoc2025) ⭐ 1 | 🐛 0 | 🌐 Java | 📅 2025-12-28 ![Last Commit on GitHub](https://img.shields.io/badge/last%20commit-2025--12--28-brightgreen)
 * [nicomyerr/advent-of-code](https://github.com/nicomyerr/advent-of-code) ⭐ 0 | 🐛 0 | 🌐 Java | 📅 2025-12-09 ![Last Commit on GitHub](https://img.shields.io/badge/last%20commit-2025--12--09-brightgreen)
@@ -575,7 +575,7 @@ Read [CONTRIBUTING.md](/.github/CONTRIBUTING.md) to learn how to add your own re
 * [nitekat1124/advent-of-code-2025](https://github.com/nitekat1124/advent-of-code-2025) ⭐ 5 | 🐛 0 | 🌐 Python | 📅 2025-12-12 ![Last Commit on GitHub](https://img.shields.io/badge/last%20commit-2025--12--12-brightgreen)
 * [0x8b/advent.of.code.each](https://github.com/0x8b/advent.of.code.each) ⭐ 4 | 🐛 0 | 🌐 Python | 📅 2025-12-09 ![Last Commit on GitHub](https://img.shields.io/badge/last%20commit-2025--12--09-brightgreen)
 * [AbdeI1/AdventOfCode](https://github.com/AbdeI1/AdventOfCode) ⭐ 2 | 🐛 0 | 🌐 Python | 📅 2025-12-12 ![Last Commit on GitHub](https://img.shields.io/badge/last%20commit-2025--12--12-brightgreen)
-* [maread99/aoc](https://github.com/maread99/aoc) ⭐ 2 | 🐛 0 | 🌐 Python | 📅 2026-01-13 ![Last Commit on GitHub](https://img.shields.io/badge/last%20commit-2026--01--13-brightgreen)
+* [maread99/aoc](https://github.com/maread99/aoc) ⭐ 2 | 🐛 0 | 🌐 Python | 📅 2026-11-30 ![Last Commit on GitHub](https://img.shields.io/badge/last%20commit-2026--01--13-brightgreen)
 * [prabhuomkar9/adventofcode](https://github.com/prabhuomkar9/adventofcode) ⭐ 2 | 🐛 0 | 🌐 Python | 📅 2025-12-11 ![Last Commit on GitHub](https://img.shields.io/badge/last%20commit-2025--12--11-brightgreen)
 * [Samarth-Pai/advent-of-code-2025](https://github.com/Samarth-Pai/advent-of-code-2025) ⭐ 1 | 🐛 0 | 🌐 Python | 📅 2025-12-11 ![Last Commit on GitHub](https://img.shields.io/badge/last%20commit-2025--12--11-brightgreen)
 * [AmericanSpirit38/Advent\_of\_code\_2025](https://github.com/AmericanSpirit38/Advent_of_code_2025) ⭐ 0 | 🐛 0 | 🌐 Python | 📅 2025-12-11 ![Last Commit on GitHub](https://img.shields.io/badge/last%20commit-2025--12--11-brightgreen)
@@ -740,4 +740,4 @@ Read [CONTRIBUTING.md](/.github/CONTRIBUTING.md) to learn how to add your own re
 
 ***
 
-> _Enhansomed by [enhansome](https://github.com/enhansome) on 2026-11-29._
+> _Enhansomed by [enhansome](https://github.com/enhansome) on 2026-11-30._
